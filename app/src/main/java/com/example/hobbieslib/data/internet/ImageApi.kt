@@ -3,6 +3,7 @@ package com.example.hobbieslib.data.internet
 import retrofit2.http.GET
 import retrofit2.http.Query
 
+// Интерфейс с http запросами, в данном случае один GET-запрос
 interface ImageApi {
 
     @GET("v1/search")

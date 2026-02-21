@@ -8,6 +8,7 @@ import androidx.room.Query
 import androidx.room.Update
 import kotlinx.coroutines.flow.Flow
 
+// Функции запросов к бд
 @Dao
 interface MediaDao {
 
